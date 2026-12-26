@@ -1,0 +1,11 @@
+/vendor/
+/composer.lock
+/.phpstan.cache/
+/.phpunit.cache/
+/.idea/
+/.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini
